@@ -6,16 +6,16 @@
 #    By: afournie <afournie@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/09/28 15:32:40 by afournie          #+#    #+#              #
-#    Updated: 2026/10/21 14:31:59 by afournie         ###   ########.fr        #
+#    Updated: 2026/12/14 10:33:07 by afournie         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
 SRC_DIR		=	.
 OBJ_DIR		=	obj
 
-SRC			=	main.cpp
+SRC			=	main.cpp PmergeMe.cpp
 
-INC			=
+INC			=	PmergeMe.hpp
 
 OBJ			=	$(SRC:%.cpp=$(OBJ_DIR)/%.o)
 
